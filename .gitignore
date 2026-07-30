@@ -1,0 +1,17 @@
+# Archivos generados localmente
+tmp/
+*.pdf
+
+# Imágenes y documentos personales cargados por el usuario
+uploads/*
+!uploads/.htaccess
+
+# Configuración del sistema y editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Registros y archivos temporales
+*.log
+*.tmp
